@@ -13,6 +13,7 @@ You make the map on your phone and send it to the watch. After that you need nei
   <img src="images/app.jpg" width="230" alt="The phone app with a finished map">
   <img src="images/watch.png" width="230" alt="The map on the watch, in Garmin's simulator">
   <img src="images/finish.png" width="230" alt="The finish time on the watch, in Garmin's simulator with an example trip">
+  <img src="images/next.png" width="230" alt="The next points on the watch, in Garmin's simulator with an example trip">
   <img src="images/profile.png" width="230" alt="The trail profile on the watch, in Garmin's simulator with example numbers">
 </p>
 
@@ -22,6 +23,7 @@ You make the map on your phone and send it to the watch. After that you need nei
 - **Maps along a route.** Open a GPX file, and the route is drawn on the map.
 - **Trail profile.** With a GPX route you also see its hills, where you are on them, and how far and how high it is to the next top.
 - **Finish time.** When you will be done, with the hills ahead counted in, and a warning if it gets dark before that.
+- **Cabins and water.** Points in your GPX file show on the map and the profile, with the distance, climb and arrival time to the next three.
 - **Off-route alert.** The watch buzzes when you leave the route, and when you are back on it.
 - **Back to start.** An arrow and the distance to where you began, with or without a route.
 - **Norgeskart in Norway**, OpenStreetMap everywhere else.
@@ -76,12 +78,14 @@ While recording, **BACK** switches between the map and the number pages, and **D
 | Activity | Time, distance, pace or speed, the clock |
 | Trail profile\* | The route's hills. The part you have done is black, and the arrow is you. Above: kilometres and climb left. Below: the way to the next top. Round window: pulse, time, pace or speed |
 | Finish\* | The clock when you are done, and the time until then. Below: the same from your last 1, 5 and 10 km and the whole trip, and when it gets dark |
+| Next\* | The next three cabins, water points or other points in your GPX file: distance, metres of climb, and when you will be there |
 | Height | Height above sea, metres of climb an hour, steepness, total up and down |
 | Lap | This lap's time, distance, and pace or speed |
 | Pulse | Now, average and highest, cadence, calories, battery |
 | To start | An arrow and the distance to where you began, in a straight line |
 
-\* Only with a GPX route. Follow it in the same direction as the file, or these two are wrong.
+\* Only with a GPX route, and **Next** only if the file has such points (up to 24). Follow the route in the same direction as the file, or these are
+wrong.
 
 The finish time counts 100 metres of climb as 1 extra kilometre. It cannot know about breaks you have not taken yet.
 
@@ -96,6 +100,7 @@ The finish time counts 100 metres of climb as 1 extra kilometre. It cannot know 
 | Sparse dots | Water |
 | Short thin dashes | Swamp |
 | Small square | Cabin |
+| House, drop or flag | A cabin, water or another point from your GPX file |
 
 ## Privacy
 

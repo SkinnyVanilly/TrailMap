@@ -12,12 +12,14 @@ You make the map on your phone and send it to the watch. After that you need nei
   <img src="images/place.jpg" width="230" alt="Choosing a place: a square on a topographic map">
   <img src="images/app.jpg" width="230" alt="The phone app with a finished map">
   <img src="images/watch.png" width="230" alt="The map on the watch, in Garmin's simulator">
+  <img src="images/profile.png" width="230" alt="The trail profile on the watch, in Garmin's simulator with example numbers">
 </p>
 
 ## What it does
 
 - **Maps of any place in the world.** Move the map under the square, and that is what the watch gets.
 - **Maps along a route.** Open a GPX file, and the route is drawn on the map.
+- **Trail profile.** With a GPX route you also see its hills, where you are on them, and the kilometres and climb that are left.
 - **Norgeskart in Norway**, OpenStreetMap everywhere else.
 - **Works without internet.** Download a whole country, or a Norwegian county with Norgeskart, to make maps offline.
 - **Records your trip** as a hike, run, trail run, walk, ski trip or bike ride, with distance, pace, height, climb, pulse and laps. It is saved to
@@ -62,6 +64,10 @@ The map follows you, with the arrow in the middle, until you move it yourself.
 | Hold UP | Menu | Menu | Menu |
 
 To record a trip: hold **UP**, choose **Start**, and pick an activity.
+
+**The trail profile** is the second number page: while recording a trip with a GPX route, press **BACK** and then **DOWN**. The part you have done is black,
+and the arrow is you. Above it are the kilometres and metres of climb that are left. The round window shows pulse, time and pace (or speed). Follow the
+route in the same direction as the GPX file, or the profile runs backwards.
 
 ## Reading the map
 
